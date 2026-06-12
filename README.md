@@ -1,4 +1,4 @@
-# 🎵 MP3 to MIDI Converter
+# 🎵 Transmidi a MP3 to MIDI Converter
 
 一个基于 `basic-pitch` 的图形化工具，可将 MP3、WAV、FLAC、M4A 等常见音频文件转换为 MIDI 格式，并支持导出 MusicXML 乐谱与 ABC 乐串代码（适合 Warframe 三线琴等场景）。
 
